@@ -26,7 +26,7 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <section>
 <h2>Was auf deinem Handy bleibt</h2>
 <p>Name, Geburtsjahr, Größe und Geschlecht, wenn du sie angibst, sowie Trainings, Läufe, Pläne, Essen, Gewicht, Fotos, Uhrwerte und Einstellungen liegen nur im Speicher dieses Browsers oder dieser App.</p>
-<p>Der Betreiber kann diese Einträge nicht sehen. Es gibt kein Konto, keine Werbung und keine Auswertung deines Verhaltens.</p>
+<p>Was du einträgst, kann der Betreiber nicht sehen. Es gibt kein Konto und keine Werbung. Nur wenn du Ja sagst, sieht er, an welchen Tagen du die App benutzt.</p>
 <p>Manche Einträge sind Gesundheitsdaten. Deshalb fragen wir dich vor dem ersten Speichern.</p>
 </section>
 <section>
@@ -35,6 +35,7 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <p>Wenn du online nach Lebensmitteln suchst oder einen Strichcode nachschlägst: Suchwort oder Nummer und deine IP-Adresse gehen an Open Food Facts.</p>
 <p>Wenn du ein Essensfoto schätzen lässt. Das ist freiwillig und fragt dich vorher extra.</p>
 <p>Wenn du selbst eine Uhr verbindest oder einer Freundesgruppe beitrittst. Beides fragt dich vorher extra.</p>
+<p>Wenn du Ja sagst, dass der Betreiber sehen darf, ob du die App benutzt. Das ist freiwillig und fragt dich vorher extra.</p>
 <p>Öffnest du „Uhr verbinden“, fragt die App den Dienst des Betreibers, welche Uhren eingerichtet sind. Dabei geht nichts über dich mit, nur deine IP-Adresse wie bei jeder Webseite.</p>
 </section>
 <section>
@@ -58,6 +59,7 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <p>Du meldest dich beim Hersteller an und stimmst dort zu. Die Werte landen auf deinem Handy.</p>
 <p>Die Anmeldung läuft über den Dienst des Betreibers. Kommt sie in einem anderen Fenster zurück, hebt er einen verschlüsselten Einmal-Code auf und zeigt dir dort eine Zahl. Nur mit dieser Zahl geht es in der App weiter. Der Code gilt 10 Minuten. Holst du ihn nicht ab, wird er spätestens in der Nacht darauf gelöscht.</p>
 <p>Fitbit: Die Werte gehen direkt von Google auf dein Handy. WHOOP: Die Werte laufen durch den Dienst des Betreibers, er speichert sie nicht.</p>
+<p>Garmin mit eigenem Schlüssel ist nur ein Test des Betreibers für sein eigenes Konto. Schlüssel und Werte laufen dabei durch den Dienst, er speichert beides nicht. Auf dem Handy liegt der Schlüssel verschlüsselt.</p>
 <p>Du kannst die Uhr jederzeit trennen und die übernommenen Daten löschen.</p>
 </section>
 <section>
@@ -81,12 +83,21 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <p>Deine Gruppe sieht Spitzname und Punkte. Auch der Betreiber könnte sie am Server sehen.</p>
 <p>Nur wenn du extra zustimmst, sieht deine Gruppe auch deinen Trainingsplan und deine Trainings der letzten 35 Tage: Tag, Name, Dauer, Übungen und wie viele Sätze. Reagiert jemand auf ein Training, sieht die Gruppe, wer es war.</p>
 <p>Von Läufen, die von Fitbit oder WHOOP kommen, sieht sie dabei nur, dass du an dem Tag gelaufen bist. Von Garmin sieht sie nichts.</p>
-<p>Auch ein Profilbild ist freiwillig und braucht deine eigene Zustimmung. Es wird klein zugeschnitten und liegt am Server, bis du es entfernst oder die Gruppe verlässt.</p>
+<p>Auch ein Profilbild ist freiwillig. Bist du in einer Gruppe oder kommst du in eine, sagt dir die App, dass es alle dort sehen, und erst mit deiner Zustimmung geht es hinaus. Es liegt klein am Server, bis du es entfernst oder die Gruppe verlässt.</p>
+<p>Eine Gruppe kann ein gemeinsames Bild haben. Jeder in der Gruppe kann es ändern oder entfernen. Es bleibt am Server, auch wenn du gehst, und wird mit der Gruppe gelöscht.</p>
 <p>Schaltest du Plan, Trainings oder Bild aus, werden sie am Server gelöscht. Nie gesendet werden Hantelgewichte, Wiederholungen, Notizen, Körpergewicht, Essen, deine Fotos vom Körper oder Puls.</p>
 <p>Schlaf und Erholung brauchen je eine eigene Zustimmung, bei WHOOP wie bei Fitbit. Aus Werten von Garmin wird nichts geteilt. Das gilt auch für Tage mit einem Lauf, der nur von Garmin kommt.</p>
 <p>Damit niemand den Dienst überlastet, zählt er deine Anfragen je Stunde und beim Gründen und Beitreten auch die Versuche je Anschluss. Deine IP-Adresse speichert er dafür nicht, nur eine Gruppennummer daraus, die jede Stunde wechselt und die sich viele Anschlüsse teilen. Beide Zähler werden in der Nacht gelöscht.</p>
 <p>Punkte werden nach 90 Tagen gelöscht, Plan und Trainings spätestens 90 Tage, nachdem dein Handy sie zuletzt geschickt hat. Wer sich 180 Tage nicht meldet, wird ganz gelöscht.</p>
 <p>Du kannst die Gruppe jederzeit verlassen. Dann sind deine Daten am Server gelöscht. In Sicherungskopien des Server-Anbieters können sie noch bis zu 7 Tage liegen.</p>
+</section>
+<section>
+<h2>Wer benutzt die App? (freiwillig)</h2>
+<p>Sagst du Ja, sieht der Betreiber deinen Spitznamen, die Version der App, an welchen Tagen du sie geöffnet hast und ob du da ein Training, einen Lauf oder Essen eingetragen hast, nur ja oder nein.</p>
+<p>Nicht gesendet werden Übungen, Gewichte, was du isst, Körpergewicht, Fotos und Werte von deiner Uhr.</p>
+<p>Das liegt mit einer zufälligen Kennung am Server bei Cloudflare. Jeder Tag wird nach 90 Tagen gelöscht.</p>
+<p>Ausschalten kannst du es unter Einstellungen, Datenschutz. Dann wird am Server alles gelöscht, ohne Internet beim nächsten Mal. In Sicherungskopien kann es noch bis zu 7 Tage liegen.</p>
+<p>Auch hier zählt der Dienst die Anfragen je Anschluss, ohne deine IP-Adresse zu speichern.</p>
 </section>
 <section>
 <h2>Wünsche und Ideen (freiwillig)</h2>
