@@ -67,7 +67,7 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <p>Wofür: um dir die Werte in der App zu zeigen und damit für dich zu rechnen, also Übersicht, Verbrauch und Punkte. Und wenn du das willst, für den Vergleich in deiner Freundesgruppe.</p>
 <p>Wo sie liegen: auf deinem Handy. Sie gehen direkt von Google dorthin. Der Dienst des Betreibers hilft nur bei der Anmeldung und sieht die Werte nicht. Sie stehen auch in Sicherungsdateien, die du selbst erstellst.</p>
 <p>Die Werte selbst, zum Beispiel HRV, Ruhepuls, Schlafzeiten, Gewicht und Trainings, bleiben auf deinem Handy. Der Betreiber kann sie nicht lesen.</p>
-<p>Nur wenn du es in der Freundesgruppe selbst einschaltest, sieht deine Gruppe je Tag eine Zahl von 0 bis 100: für Schlaf, Erholung, Plantreue oder Belastung. Schlaf und Erholung brauchen je eine eigene Zustimmung. Bei Plantreue und Belastung zählen auch Läufe von der Uhr mit.</p>
+<p>Nur wenn du es in der Freundesgruppe selbst einschaltest, sieht deine Gruppe je Tag eine Zahl von 0 bis 100: für Schlaf, Erholung, Plantreue oder Belastung. Zeigst du deine Trainings, sieht sie auch, an welchen Tagen du mit Fitbit gelaufen bist, ohne Strecke, Dauer oder Puls. Schlaf und Erholung brauchen je eine eigene Zustimmung. Bei Plantreue und Belastung zählen auch Läufe von der Uhr mit.</p>
 <p>Diese Zahlen liegen dafür auf dem Server bei Cloudflare, höchstens 90 Tage. Der Betreiber könnte sie dort technisch sehen. Schaltest du das Teilen aus, werden sie dort gelöscht.</p>
 <p>Aus Werten von Garmin wird nichts geteilt.</p>
 <p>Nichts davon wird verkauft, für Werbung benutzt oder an eine KI geschickt.</p>
@@ -77,11 +77,15 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 </section>
 <section>
 <h2>Freundesgruppe (freiwillig)</h2>
-<p>Am Server liegen: Name und Einladungscode der Gruppe, dein Spitzname, die Punkte je Tag, die du freigibst, der Tag, an dem sich dein Handy zuletzt gemeldet hat, und ein Prüfwert deines geheimen Schlüssels.</p>
-<p>Deine Gruppe sieht Spitzname und Punkte. Auch der Betreiber könnte sie am Server sehen. Nie gesendet werden Gewicht, Kalorien, Fotos, Puls oder Sätze.</p>
+<p>Am Server liegen: Name, Einladungscode und gemeinsames Ziel der Gruppe, dein Spitzname, die Punkte je Tag, die du freigibst, der Tag, an dem sich dein Handy zuletzt gemeldet hat, und ein Prüfwert deines geheimen Schlüssels.</p>
+<p>Deine Gruppe sieht Spitzname und Punkte. Auch der Betreiber könnte sie am Server sehen.</p>
+<p>Nur wenn du extra zustimmst, sieht deine Gruppe auch deinen Trainingsplan und deine Trainings der letzten 35 Tage: Tag, Name, Dauer, Übungen und wie viele Sätze. Reagiert jemand auf ein Training, sieht die Gruppe, wer es war.</p>
+<p>Von Läufen, die von Fitbit oder WHOOP kommen, sieht sie dabei nur, dass du an dem Tag gelaufen bist. Von Garmin sieht sie nichts.</p>
+<p>Auch ein Profilbild ist freiwillig und braucht deine eigene Zustimmung. Es wird klein zugeschnitten und liegt am Server, bis du es entfernst oder die Gruppe verlässt.</p>
+<p>Schaltest du Plan, Trainings oder Bild aus, werden sie am Server gelöscht. Nie gesendet werden Hantelgewichte, Wiederholungen, Notizen, Körpergewicht, Essen, deine Fotos vom Körper oder Puls.</p>
 <p>Schlaf und Erholung brauchen je eine eigene Zustimmung, bei WHOOP wie bei Fitbit. Aus Werten von Garmin wird nichts geteilt. Das gilt auch für Tage mit einem Lauf, der nur von Garmin kommt.</p>
 <p>Damit niemand den Dienst überlastet, zählt er deine Anfragen je Stunde und beim Gründen und Beitreten auch die Versuche je Anschluss. Deine IP-Adresse speichert er dafür nicht, nur eine Gruppennummer daraus, die jede Stunde wechselt und die sich viele Anschlüsse teilen. Beide Zähler werden in der Nacht gelöscht.</p>
-<p>Punkte werden nach 90 Tagen gelöscht. Wer sich 180 Tage nicht meldet, wird ganz gelöscht.</p>
+<p>Punkte werden nach 90 Tagen gelöscht, Plan und Trainings spätestens 90 Tage, nachdem dein Handy sie zuletzt geschickt hat. Wer sich 180 Tage nicht meldet, wird ganz gelöscht.</p>
 <p>Du kannst die Gruppe jederzeit verlassen. Dann sind deine Daten am Server gelöscht. In Sicherungskopien des Server-Anbieters können sie noch bis zu 7 Tage liegen.</p>
 </section>
 <section>
