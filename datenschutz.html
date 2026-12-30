@@ -66,11 +66,11 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <h2>Daten von Google (Fitbit und Garmin)</h2>
 <p>Verbindest du Fitbit oder Garmin, liest Dropset über Google Health mit. Dropset liest nur und ändert dort nichts.</p>
 <p>Gelesen werden: Schlaf, Schritte, Bewegung und Trainings (mit Dauer, Strecke, Kalorien und Puls), verbrauchte Kalorien, Puls und Ruhepuls, HRV (wie stark der Abstand zwischen Herzschlägen schwankt), Atemfrequenz, Sauerstoff im Blut, Hauttemperatur im Schlaf und Gewicht.</p>
-<p>Wofür: um dir die Werte in der App zu zeigen und damit für dich zu rechnen, also Übersicht, Verbrauch und Punkte. Und wenn du das willst, für den Vergleich in deiner Freundesgruppe.</p>
+<p>Wofür: um dir die Werte in der App zu zeigen und damit für dich zu rechnen, also Übersicht, Verbrauch und Punkte. Und wenn du das willst, für den Vergleich in deinen Freundesgruppen.</p>
 <p>Wo sie liegen: auf deinem Handy. Sie gehen direkt von Google dorthin. Der Dienst des Betreibers hilft nur bei der Anmeldung und sieht die Werte nicht. Sie stehen auch in Sicherungsdateien, die du selbst erstellst.</p>
-<p>Die Werte selbst, zum Beispiel HRV, Ruhepuls, Schlafzeiten, Gewicht und Trainings, bleiben auf deinem Handy. Der Betreiber kann sie nicht lesen.</p>
-<p>Nur wenn du es in der Freundesgruppe selbst einschaltest, sieht deine Gruppe je Tag eine Zahl von 0 bis 100: für Schlaf, Erholung, Plantreue oder Belastung. Zeigst du deine Trainings, sieht sie auch, an welchen Tagen du mit Fitbit gelaufen bist, ohne Strecke, Dauer oder Puls. Schlaf und Erholung brauchen je eine eigene Zustimmung. Bei Plantreue und Belastung zählen auch Läufe von der Uhr mit.</p>
-<p>Diese Zahlen liegen dafür auf dem Server bei Cloudflare, höchstens 90 Tage. Der Betreiber könnte sie dort technisch sehen. Schaltest du das Teilen aus, werden sie dort gelöscht.</p>
+<p>Alles andere, zum Beispiel HRV, Puls, wann du schläfst, Schlafphasen, Strecken und Gewicht, bleibt auf deinem Handy. Der Betreiber kann es nicht lesen.</p>
+<p>Nur wenn du es in einer Freundesgruppe selbst einschaltest, sieht diese Gruppe Werte von Fitbit, und zwar je Teil mit eigener Zustimmung. Bewegung: Schritte je Tag und erkannte Aktivitäten mit Art und Dauer. Schlaf: eine Note von 0 bis 100 und wie lange du geschlafen hast. Erholung: eine Zahl von 0 bis 100. Zeigst du dein Training, sieht sie auch, an welchen Tagen du mit Fitbit gelaufen bist.</p>
+<p>Das liegt dafür auf dem Server bei Cloudflare: Noten höchstens 90 Tage, Schritte, Aktivitäten und Schlafdauer nur von den letzten 7 Tagen. Der Betreiber könnte es dort technisch sehen. Schaltest du es aus, wird es dort gelöscht.</p>
 <p>Aus Werten von Garmin wird nichts geteilt.</p>
 <p>Nichts davon wird verkauft, für Werbung benutzt oder an eine KI geschickt.</p>
 <p>Löschen: Unter Einstellungen, Uhr verbinden kannst du trennen und die übernommenen Daten löschen. Unter Einstellungen, Sicherung kannst du alles löschen. Gespeicherte Sicherungsdateien löschst du selbst. Den Zugriff kannst du auch in deinem Google-Konto entfernen (myaccount.google.com/permissions).</p>
@@ -78,18 +78,22 @@ a { display: inline-flex; align-items: center; min-height: 48px; margin: 0 4px; 
 <p lang="en">The use of information received from Google Health API and/or Developer Tools will adhere to the Google Health API Developer and User Data Policy, including the Limited Use requirements. The same applies to the Google API Services User Data Policy, including its Limited Use requirements.</p>
 </section>
 <section>
-<h2>Freundesgruppe (freiwillig)</h2>
-<p>Am Server liegen: Name, Einladungscode und gemeinsames Ziel der Gruppe, dein Spitzname, die Punkte je Tag, die du freigibst, der Tag, an dem sich dein Handy zuletzt gemeldet hat, und ein Prüfwert deines geheimen Schlüssels.</p>
-<p>Deine Gruppe sieht Spitzname und Punkte. Auch der Betreiber könnte sie am Server sehen.</p>
-<p>Nur wenn du extra zustimmst, sieht deine Gruppe auch deinen Trainingsplan und deine Trainings der letzten 35 Tage: Tag, Name, Dauer, Übungen und wie viele Sätze. Reagiert jemand auf ein Training, sieht die Gruppe, wer es war.</p>
+<h2>Freundesgruppen (freiwillig)</h2>
+<p>Du kannst in mehreren Gruppen sein. Was du zeigst, stellst du für jede Gruppe einzeln ein. Am Anfang ist alles aus.</p>
+<p>Am Server liegen: Name und Einladungscode der Gruppe, dein Spitzname, ob du Admin bist, was du freigibst, der Tag, an dem sich dein Handy zuletzt gemeldet hat, und ein Prüfwert deines geheimen Schlüssels.</p>
+<p>Deine Gruppe sieht deinen Spitznamen und was du freigibst. Auch der Betreiber könnte es am Server sehen.</p>
+<p>Admins sind zuerst die, die eine Gruppe gründen. Sie können Spitznamen in der Gruppe ändern, andere zu Admins machen und Leute entfernen. Wer entfernt wird, dessen Daten werden am Server sofort gelöscht. Geht der letzte Admin, wird es, wer am längsten dabei ist.</p>
+<p>Training: Nur wenn du zustimmst, sieht die Gruppe deinen Trainingsplan, was heute und in den nächsten Tagen ansteht, wie viele Trainings du diese Woche geschafft hast, ob du gerade trainierst und wie weit du bist. Dazu deine Trainings der letzten 35 Tage: Tag, Name, Dauer, Übungen und wie viele Sätze. Reagiert jemand auf ein Training, sieht die Gruppe, wer es war.</p>
+<p>Gewichte: Nur mit einer weiteren Zustimmung sieht sie bei diesen Trainings auch Kilo und Wiederholungen je Satz.</p>
+<p>Bewegung, Schlaf und Erholung: je eine eigene Zustimmung, bei WHOOP wie bei Fitbit. Bewegung sind Schritte und Aktivitäten mit Art und Dauer, Schlaf ist eine Note und die Dauer, Erholung eine Zahl von 0 bis 100. Die Gruppe sieht auch, ob du überhaupt einen Tracker benutzt, sobald du einen dieser Teile oder dein Training zeigst.</p>
 <p>Von Läufen, die von Fitbit oder WHOOP kommen, sieht sie dabei nur, dass du an dem Tag gelaufen bist. Von Garmin sieht sie nichts.</p>
 <p>Auch ein Profilbild ist freiwillig. Bist du in einer Gruppe oder kommst du in eine, sagt dir die App, dass es alle dort sehen, und erst mit deiner Zustimmung geht es hinaus. Es liegt klein am Server, bis du es entfernst oder die Gruppe verlässt.</p>
 <p>Eine Gruppe kann ein gemeinsames Bild haben. Jeder in der Gruppe kann es ändern oder entfernen. Es bleibt am Server, auch wenn du gehst, und wird mit der Gruppe gelöscht.</p>
-<p>Schaltest du Plan, Trainings oder Bild aus, werden sie am Server gelöscht. Nie gesendet werden Hantelgewichte, Wiederholungen, Notizen, Körpergewicht, Essen, deine Fotos vom Körper oder Puls.</p>
-<p>Schlaf und Erholung brauchen je eine eigene Zustimmung, bei WHOOP wie bei Fitbit. Aus Werten von Garmin wird nichts geteilt. Das gilt auch für Tage mit einem Lauf, der nur von Garmin kommt.</p>
+<p>Was du ausschaltest, wird am Server gelöscht. Nie gesendet werden Notizen, Körpergewicht, Essen, deine Fotos vom Körper, Puls, Strecken oder Orte.</p>
+<p>Aus Werten von Garmin wird nichts geteilt.</p>
 <p>Damit niemand den Dienst überlastet, zählt er deine Anfragen je Stunde und beim Gründen und Beitreten auch die Versuche je Anschluss. Deine IP-Adresse speichert er dafür nicht, nur eine Gruppennummer daraus, die jede Stunde wechselt und die sich viele Anschlüsse teilen. Beide Zähler werden in der Nacht gelöscht.</p>
-<p>Punkte werden nach 90 Tagen gelöscht, Plan und Trainings spätestens 90 Tage, nachdem dein Handy sie zuletzt geschickt hat. Wer sich 180 Tage nicht meldet, wird ganz gelöscht.</p>
-<p>Du kannst die Gruppe jederzeit verlassen. Dann sind deine Daten am Server gelöscht. In Sicherungskopien des Server-Anbieters können sie noch bis zu 7 Tage liegen.</p>
+<p>Noten werden nach 90 Tagen gelöscht, Plan und Trainings spätestens 90 Tage, nachdem dein Handy sie zuletzt geschickt hat, der Stand von heute (was ansteht, läuft gerade, Schritte, Aktivitäten, Schlafdauer) nach 14 Tagen. Wer sich 180 Tage nicht meldet, wird ganz gelöscht.</p>
+<p>Du kannst jede Gruppe jederzeit verlassen. Dann sind deine Daten aus dieser Gruppe am Server gelöscht. In Sicherungskopien des Server-Anbieters können sie noch bis zu 7 Tage liegen.</p>
 </section>
 <section>
 <h2>Wer benutzt die App? (freiwillig)</h2>
