@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Satzwerk",
-  "short_name": "Satzwerk",
+  "name": "Dropset",
+  "short_name": "Dropset",
   "description": "Dein Trainingsbuch. Offline, ohne Konto.",
   "lang": "de",
   "dir": "ltr",
@@ -9,8 +9,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#121a27",
-  "theme_color": "#151e2d",
+  "background_color": "#17211c",
+  "theme_color": "#17211c",
   "categories": ["fitness", "health"],
   "icons": [
     { "src": "symbole/symbol-192.png", "sizes": "192x192", "type": "image/png" },

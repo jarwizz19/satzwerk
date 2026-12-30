@@ -1,4 +1,4 @@
-Satzwerk benutzt diese freien Pakete:
+Dropset benutzt diese freien Pakete:
 
 base64-js 1.5.1 (MIT)
 
