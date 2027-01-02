@@ -1,9 +1,0 @@
-import{$o as e,_a as t,es as n,ys as r}from"./index-CIQBMjDW.js";import"./suche-P45_mq6S.js";(e=>r(e).replace(/ /g,``))(`DROPSET-PLAN 1
-Plan: Beispielplan
-Training: Push | Tage: Mo, Do
-- Bankdrücken | 3x6-8 | Pause 180 | Aufwärmen 2 | Start 60 kg
-- Seitheben | 3x12-15 | Pause 60 | Supersatz A
-- Dips | 3xMax | Pause 60 | Supersatz A | Notiz: langsam ablassen
-- Unterarmstütz | 3x40 Sek | Pause 60
-Lauf: Locker laufen | Tage: Sa | 30 Min | Steigerung: alle 2 Wochen +5 Min bis 60
-ENDE`.replace(/^.*\n/,``).replace(/\nENDE$/,``));var i={};[`mo montag montags mon monday`,`di dienstag dienstags tue tuesday`,`mi mittwoch mittwochs wed wednesday`,`do donnerstag donnerstags don thu thursday`,`fr freitag freitags fre fri friday`,`sa samstag samstags sam sonnabend sat saturday`,`so sonntag sonntags son sun sunday`].forEach((e,t)=>{for(let n of e.split(` `))i[n]=t+1});var a={notiz:`notiz notizen hinweis bemerkung kommentar tipp note ausfuehrung`,pause:`pause satzpause pausen pausenzeit rest`,aufwaermen:`aufwaermen aufwaermsaetze aufwaermsatz warmup warmupsaetze`,start:`start startgewicht gewicht last arbeitsgewicht weight`,supersatz:`supersatz superset`,saetze:`saetze satz sets umfang`,ziel:`wdh wiederholungen wiederholung reps`,zeit:`zeit dauer sekunden haltezeit`,muskel:`muskel muskelgruppe zielmuskel`,geraet:`geraet equipment`};new Map(Object.keys(a).flatMap(e=>a[e].split(` `).map(t=>[t,e])));var o=e=>r(e).replace(/ /g,``)||e.toLowerCase();t.map(e=>n(e,0));function s(n){let i=new Set(n.map(e=>e.id)),a=n.filter(e=>!e.archiviert).map(e=>[e.name,e.id]),s=t.filter(t=>i.has(e(t))).flatMap(t=>[t.name,...t.auchBekanntAls??[]].map(n=>[n,e(t)])),c=[r,o].flatMap(e=>[a,s].map(t=>{let n=new Map;for(let[r,i]of t){let t=e(r);n.set(t,n.has(t)&&n.get(t)!==i?null:i)}return{form:e,buch:n}}));return e=>{let t=c.find(({form:t,buch:n})=>t(e)&&n.has(t(e)));return t?.buch.get(t.form(e))??null}}export{s as t};
